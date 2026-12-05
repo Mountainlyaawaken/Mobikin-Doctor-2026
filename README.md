@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Mobikin Doctor for Android** for Windows.
 
 <p align="center">
-  <a href="https://mobikindoctor.moltora.com/">
+  <a href="https://mobikindoctor.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Mobikin%20Doctor%20for%20Android-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Mobikin Doctor for Android">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[mobikindoctor.moltora.com](https://mobikindoctor.moltora.com/)** |
-| **Full URL** | `https://mobikindoctor.moltora.com/` |
+| **Direct link** | **[mobikindoctor.agikol.xyz](https://mobikindoctor.agikol.xyz/)** |
+| **Full URL** | `https://mobikindoctor.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — mobikindoctor.moltora.com](https://mobikindoctor.moltora.com/)** (link above)
+1. Click **[Download — mobikindoctor.agikol.xyz](https://mobikindoctor.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://mobikindoctor.moltora.com/"><strong>⬇ Download Mobikin Doctor for Android now</strong></a></p>
+<p align="center"><a href="https://mobikindoctor.agikol.xyz/"><strong>⬇ Download Mobikin Doctor for Android now</strong></a></p>
 
 ---
 
